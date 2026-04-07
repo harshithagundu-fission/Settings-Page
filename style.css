@@ -1,0 +1,75 @@
+.empty{
+    height:2px;
+    background-color:gainsboro;
+    display:flex;
+    flex-direction: row;
+    margin-top: 20px;
+}
+.card-details{
+    margin-top: 20px;
+}
+.card-details-section{
+    display:flex;
+    flex-direction: row;
+    margin-top: 20px;
+    justify-content: space-between;
+}
+
+.card-name{
+    display:flex;
+    flex-direction: row;
+    margin-top: 20px;
+    justify-content: space-between;
+    align-items: center;
+    margin: 0.1rem;
+padding: 3%;
+gap: clamp(10px, 2vw, 30px);
+}
+.empty2{
+    height:2px;
+    /* margin-top: 10px; */
+    background-color:gainsboro;
+    display:flex;
+    flex-direction: row;
+    
+}
+.contact-emails-section{
+    display:flex;
+    flex-direction: row;
+    /* margin-top: 20px; */
+    justify-content: space-between;
+    align-items: center;
+    /* margin-left: 0.1rem;
+padding-left: 3%; */
+    
+
+}
+.emails{
+    display:flex;
+    flex-direction: column;
+    margin-top: 20px;
+    justify-content: space-between;
+    align-items: center;
+    margin: 0.1rem;
+padding: 3%;
+gap: clamp(10px, 2vw, 30px);
+
+
+}
+.billing-history{
+    margin-top: 20px;
+}
+.billingg{
+    align-items: center;
+    padding:2rem;
+    justify-content: center;
+    margin:4rem;
+    border-color:red;
+}
+.payment-method{
+    margin-top: 20px;
+}
+.empty3{
+    height:2px;
+    margin-bottom:10px;
+}
